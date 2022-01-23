@@ -16,12 +16,16 @@
 
 **[6. How to view tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[2ttps://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[7. How to post tweets? ] (https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[2.What can you do with a Twitter Bot? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[8. How to reply to mentions?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+
+**[9. How to upload photos?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+
+**[10. API rate limits](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+
+**[11. Putting everything together: Twitter Bot ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
 
-78. How to reply to mentions?
-9. How to upload photos?
-10. API rate limits
-11. Putting everything together: Twitter Bot
+
+
