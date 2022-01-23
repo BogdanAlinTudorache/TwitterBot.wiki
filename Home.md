@@ -1,5 +1,6 @@
 ***
-#         The Twitter Bot Handbook 🤖🐣***
+#         The Twitter Bot Handbook 🤖🐣
+***
 ## Chapters
 ***
 
