@@ -16,7 +16,7 @@
 
 **[6. How to view tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[7. How to post tweets? ] (https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[7. How to post tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
 **[8. How to reply to mentions?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
