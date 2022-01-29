@@ -6,7 +6,7 @@
 
 **[1. What is a bot?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[2. What can you do with a Twitter Bot? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[2. What can you do with a Twitter Bot? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/2.-What-can-you-do-with-a-Twitter-Bot%3F)**
 
 **[3. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
