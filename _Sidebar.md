@@ -23,7 +23,7 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 ### ⚫️ [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
-### 🔺🔻 [Mail](mailito:tudorache.a.bogdan@gmail.com)
+### 🔺🔻 tudorache.a.bogdan @gmail.com
 
 
 
