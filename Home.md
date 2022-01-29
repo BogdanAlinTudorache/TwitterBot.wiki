@@ -8,9 +8,11 @@
 
 **[2. What can you do with a Twitter Bot? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/2.-What-can-you-do-with-a-Twitter-Bot%3F)**
 
-**[3. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[3. How to get a Twitter Developer account?]()
 
-**[4. How to install Tweepy?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[4. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+
+**[5. How to install Tweepy?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
 **[5. How do you authenticate to Twitter? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
