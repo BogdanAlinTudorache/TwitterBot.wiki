@@ -17,6 +17,10 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 # Contact: 
 
+### 🟦 [Twitter](https://twitter.com/b_tudorache)
+
+### 🟥 [BerryNews Twitter Bot](https://twitter.com/berrynewsorg)
+
 ### ⚫️ [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
 ### ⚪️ [Github](https://github.com/BogdanAlinTudorache)
