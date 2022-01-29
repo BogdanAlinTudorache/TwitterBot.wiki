@@ -8,7 +8,7 @@
 
 **[2. What can you do with a Twitter Bot? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/2.-What-can-you-do-with-a-Twitter-Bot%3F)**
 
-**[3. How to get a Twitter Developer account?]()
+**[3. How do you get a Twitter Developer account?]()**
 
 **[4. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
