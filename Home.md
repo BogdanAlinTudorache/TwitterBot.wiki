@@ -10,7 +10,7 @@
 
 **[3. How do you get a Twitter Developer account?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/3.-How-do-you-get-a-Twitter-Developer-account%3F)**
 
-**[4. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[4. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/4.-What-is-Tweepy%3F)**
 
 **[5. How to install Tweepy?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
