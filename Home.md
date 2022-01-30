@@ -3,7 +3,7 @@
 ***
 
 ***
-# This is not a tutorial on how to set up Tweepy or a Twitter developer account but a simple wrap-up and guideline on what you need for a twitter bot.
+This is not a tutorial on how to set up Tweepy or a Twitter developer account but a simple wrap-up and guideline on what you need for a twitter bot.
 ***
 
 ## Chapters
