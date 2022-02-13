@@ -17,11 +17,11 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 # Contact: 
 
-### 🟦 [BT Twitter](https://twitter.com/b_tudorache)
+### 🐣 [BT Twitter](https://twitter.com/b_tudorache)
 
-### 🟥 [BN Twitter Bot](https://twitter.com/berrynewsorg)
+### 🐣🤖 [BN Twitter Bot](https://twitter.com/berrynewsorg)
 
-### ⚫️ [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
+### 🤓 [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
 ### 🔺🔻 tudorache.a.bogdan@gmail.com
 
