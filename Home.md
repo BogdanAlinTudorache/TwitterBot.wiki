@@ -31,8 +31,8 @@ This is not a tutorial on how to set up Tweepy or a Twitter developer account bu
 
 **[11. API rate limits](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[12. Putting everything together: Twitter Bot ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[12. Putting everything together: Twitter Bot with source code](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[13. Bonus: Source Code]()**
+
 
 
