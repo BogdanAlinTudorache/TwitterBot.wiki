@@ -17,22 +17,22 @@ This is not a tutorial on how to set up Tweepy or a Twitter developer account bu
 
 **[4. What is Tweepy? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/4.-What-is-Tweepy%3F)**
 
-**[5. How to install Tweepy?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[5. How to install Tweepy?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/5.-How-to-install-Tweepy%3F)**
 
-**[5. How do you authenticate to Twitter? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[6. How do you authenticate to Twitter? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[6. How to view tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[7. How to view tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[7. How to post tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[8. How to post tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[8. How to reply to mentions?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[9. How to reply to mentions?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[9. How to upload photos?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[10. How to upload photos?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[10. API rate limits](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[11. API rate limits](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[11. Putting everything together: Twitter Bot ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[12. Putting everything together: Twitter Bot ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
-**[12. Bonus: Source Code]()**
+**[13. Bonus: Source Code]()**
 
 
