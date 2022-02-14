@@ -17,12 +17,12 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 # Contact: 
 
-### 🟦 [BT Twitter](https://twitter.com/b_tudorache)
+### 🐣 [BT Twitter](https://twitter.com/b_tudorache)
 
-### 🟥 [BN Twitter Bot](https://twitter.com/berrynewsorg)
+### 🐣🤖 [BN Twitter Bot](https://twitter.com/berrynewsorg)
 
-### ⚫️ [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
+### 💼 [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
-### ⚪️ [Github](https://github.com/BogdanAlinTudorache)
+### 🖥 [Github](https://github.com/BogdanAlinTudorache)
 
 ### 🔺🔻 tudorache.a.bogdan@gmail.com
