@@ -21,7 +21,7 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 
 ### 🐣🤖 [BN Twitter Bot](https://twitter.com/berrynewsorg)
 
-### 🤓 [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
+### 💼 [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
 ### 🔺🔻 tudorache.a.bogdan@gmail.com
 
