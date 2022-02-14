@@ -21,7 +21,7 @@ This is not a tutorial on how to set up Tweepy or a Twitter developer account bu
 
 **[6. How do you authenticate to Twitter? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/6.-How-do-you-authenticate-to-Twitter%3F)**
 
-**[7. How to view tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[7. How to view tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/7.-How-to-view-tweets%3F)**
 
 **[8. How to post tweets? ](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
 
