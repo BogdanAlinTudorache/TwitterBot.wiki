@@ -27,7 +27,7 @@ This is not a tutorial on how to set up Tweepy or a Twitter developer account bu
 
 **[9. How to reply to mentions?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/9.-How-to-reply-to-mentions%3F)**
 
-**[10. How to upload photos?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/1.-What-is-a-Bot%3F)**
+**[10. How to upload photos?](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/10.-How-to-upload-photos%3F)**
 
 **[11. API rate limits](https://github.com/BogdanAlinTudorache/TwitterBot/wiki/11.-API-rate-limits)**
 
