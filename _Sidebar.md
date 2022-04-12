@@ -12,19 +12,17 @@ https://drive.google.com/file/d/1MTHBtw8qCpni3fY49WcYO0zkqkOmIeru/view?usp=shari
 [[[./linkedin_logo.png]]](http://drive.google.com/uc?export=view&id=12CVAA8yW2I2o7jSLaKJuxRIZ6gKue_Lc) 
 🟥🟧🟨🟩🟦🟪⬛️⬜️🟫
 
+### 🐣  [BT Twitter](https://twitter.com/b_tudorache)
 
+### 🐣🤖  [BN Twitter](https://twitter.com/berrynewsorg)
 -->
 
 # Contact: 
 
-### 🐣 [BT Twitter](https://twitter.com/b_tudorache)
+### 🔗🌳 [All-in-One](https://linktr.ee/berrynewsorg)
 
-### 🐣🤖 [BN Twitter Bot](https://twitter.com/berrynewsorg)
-
-### 💼 [LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
+### 💼  [ BT LinkedIn](https://www.linkedin.com/in/bogdan-tudorache/)
 
 ### 🔺🔻 tudorache.a.bogdan@gmail.com
-
-
 
 
